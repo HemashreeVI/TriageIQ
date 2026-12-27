@@ -1,7 +1,7 @@
 # TriageIQ console in demo mode: simulated tickets and AI results, no email, no phone alerts,
 # no secrets needed. The full system (Kafka, Qdrant, Ollama, Gmail) runs on your own machine;
 # see the README.
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 WORKDIR /app
 COPY requirements.txt .
